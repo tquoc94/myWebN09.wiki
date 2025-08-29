@@ -1,4 +1,4 @@
-[text](url)Welcome to the myWebN09 wiki!
+Welcome to the myWebN09 wiki!
 1. Cú pháp cơ bản của PHP
  Mã PHP bắt đầu bằng `<?php` và kết thúc bằng `?>`.
  Dấu chấm phẩy `;` dùng để kết thúc mỗi câu lệnh.
