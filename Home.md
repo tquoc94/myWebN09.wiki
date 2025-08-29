@@ -1,4 +1,4 @@
-Welcome to the myWebN09 wiki!
+[text](url)Welcome to the myWebN09 wiki!
 1. Cú pháp cơ bản của PHP
  Mã PHP bắt đầu bằng `<?php` và kết thúc bằng `?>`.
  Dấu chấm phẩy `;` dùng để kết thúc mỗi câu lệnh.
@@ -28,4 +28,4 @@ for: Lặp với số lần xác định.
 while: Lặp khi điều kiện còn đúng.
 foreach: Duyệt qua từng phần tử của mảng.
 
-[![alt](url)](https://avatars.githubusercontent.com/u/227922761?v=4)
+[[text](url)](https://avatars.githubusercontent.com/u/227922761?v=4)[![alt](url)](https://avatars.githubusercontent.com/u/227922761?v=4)
