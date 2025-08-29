@@ -3,7 +3,7 @@
  Mã PHP bắt đầu bằng `<?php` và kết thúc bằng `?>`.
  Dấu chấm phẩy `;` dùng để kết thúc mỗi câu lệnh.
  PHP không cần khai báo kiểu dữ liệu trước khi dùng biến.
-![alt](url)
+
 2. Biến (Variables)
  Bắt đầu bằng ký hiệu `$`, ví dụ: `$name = "An";`
  Có thể lưu trữ các kiểu dữ liệu như: số, chuỗi, mảng, boolean,...
