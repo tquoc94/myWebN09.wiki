@@ -28,4 +28,4 @@ for: Lặp với số lần xác định.
 while: Lặp khi điều kiện còn đúng.
 foreach: Duyệt qua từng phần tử của mảng.
 
-(url)https://github.com/account
+[![alt](url)](https://avatars.githubusercontent.com/u/227922761?v=4)
