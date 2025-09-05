@@ -88,12 +88,33 @@ PHP enables rapid development due to its simplicity and a wide range of built-in
 With continuous updates, modern PHP (especially when combined with frameworks) supports secure, scalable, and robust web applications.
 # the 3rd sprint task
 ## user story 4 : route
-# user strong 5 : route
+Route::get('/hienthiSinhvien', 'App\Http\Controllers\SinhvienController@hienthiSinhvien');
 Điều khiển / định tuyến bộ điều khiển (controller) thực hiện gửi dữ liệu (mdel) ra bộ hiển thị ( vierw )
 ## user story 5 : controller
 ### nội dung 
 xử lí logic công việc giữa dữ liệu ( model ) và giao diện (view)
 
 code : 
-..
+sinhviencontroller
+Path: App\Http\Controllers\SinhvienController
+php artisan make:controller SinhvienController
+
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class SinhvienController extends Controller
+{
+    public function hienthiSinhvien(){
+
+        return(view('', compact('')));
+    }
+}
+
+## user story 6 : view
+View là thành phần giao diện người dùng (UI) của ứng dụng web – nơi hiển thị dữ liệu cho người dùng, thường là dưới dạng HTML, có thể kết hợp với CSS, JavaScript 
+code : 
+.. 
 ..
