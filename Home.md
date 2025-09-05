@@ -1,4 +1,4 @@
-#story 1 :
+# story 1 :
 PHP starts with an opening tag and ends with a closing tag to separate PHP code from HTML.
 
 Variables in PHP are declared using a dollar sign and do not require explicit data types.
