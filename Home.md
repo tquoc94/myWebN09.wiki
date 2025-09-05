@@ -85,6 +85,8 @@ It is open-source, widely supported, and has a large community with plenty of re
 PHP enables rapid development due to its simplicity and a wide range of built-in functions.
 
 With continuous updates, modern PHP (especially when combined with frameworks) supports secure, scalable, and robust web applications.
+#user strong 5 : route
+Điều khiển / định tuyến bộ điều khiển (controller) thực hiện gửi dữ liệu (mdel) ra bộ hiển thị ( vierw )
 
 ![download](https://github.com/user-attachments/assets/a398c370-ab05-48b6-92bf-8a12e8b8d59c)
 
