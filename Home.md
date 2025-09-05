@@ -86,6 +86,14 @@ PHP enables rapid development due to its simplicity and a wide range of built-in
  ![download](https://github.com/user-attachments/assets/a398c370-ab05-48b6-92bf-8a12e8b8d59c)
 
 With continuous updates, modern PHP (especially when combined with frameworks) supports secure, scalable, and robust web applications.
+# the 3rd sprint task
+## user story 4 : route
 # user strong 5 : route
 Điều khiển / định tuyến bộ điều khiển (controller) thực hiện gửi dữ liệu (mdel) ra bộ hiển thị ( vierw )
+## user story 5 : controller
+### nội dung 
+xử lí logic công việc giữa dữ liệu ( model ) và giao diện (view)
 
+code : 
+..
+..
