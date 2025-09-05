@@ -94,7 +94,6 @@ Route::get('/hienthiSinhvien', 'App\Http\Controllers\SinhvienController@hienthiS
 ### nội dung 
 xử lí logic công việc giữa dữ liệu ( model ) và giao diện (view)
 
-code : 
 sinhviencontroller
 Path: App\Http\Controllers\SinhvienController
 php artisan make:controller SinhvienController
