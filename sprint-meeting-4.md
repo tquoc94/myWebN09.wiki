@@ -9,14 +9,17 @@
 ### Database: nơi lưu trữ dữ liệu
 
 Model: là lớp (class) trong Laravel dùng để đại diện cho một bảng trong database và tương tác với bảng đó thông qua các phương thức của Eloquent.
-```php class Student extends Model
+```class custom extends Model
+{
 {
     public $fillable = [
-        'studentID',
-        'studentName',
-        'studentAddress',
+        'customID',
+        'customName',
+        'customAddress',
     ];
 }
+}
+
 ```
 
 # User story 9: ORM
