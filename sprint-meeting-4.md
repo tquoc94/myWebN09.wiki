@@ -27,8 +27,15 @@ Table: Student(id, studentID, studentName, studentAddress, CreatedAt)
 ORM là kĩ thuật làm việc với cơ sở dữ liệu bằng đối tượng
 # code 
 ```
- php artisan key:generate
+php artisan key:generate
 php artisan migrate
 php artisan db:seed
 ```
+Student Model Class Student extends Model {
+}
+```
+php artisan key:generate
+```
+
 # User story 10: CRUD
+Là 4 thao tác cơ bản khi làm việc với dữ liệu (Create-Read-Update-Delete)
