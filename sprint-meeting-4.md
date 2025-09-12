@@ -10,7 +10,7 @@
 
 Model: là lớp (class) trong Laravel dùng để đại diện cho một bảng trong database và tương tác với bảng đó thông qua các phương thức của Eloquent.
 ```class custom extends Model
-{
+
 {
     public $fillable = [
         'customID',
@@ -18,7 +18,7 @@ Model: là lớp (class) trong Laravel dùng để đại diện cho một bản
         'customAddress',
     ];
 }
-}
+
 
 ```
 
