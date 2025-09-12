@@ -17,6 +17,7 @@ Model: là lớp (class) trong Laravel dùng để đại diện cho một bản
         'studentAddress',
     ];
 }
+```
 
 # User story 9: ORM
 # User story 10: CRUD
