@@ -21,6 +21,14 @@ Model: là lớp (class) trong Laravel dùng để đại diện cho một bản
 
 
 ```
+Table: Student(id, studentID, studentName, studentAddress, CreatedAt)
 
 # User story 9: ORM
+ORM là kĩ thuật làm việc với cơ sở dữ liệu bằng đối tượng
+# code 
+```
+ php artisan key:generate
+php artisan migrate
+php artisan db:seed
+```
 # User story 10: CRUD
