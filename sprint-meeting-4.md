@@ -47,7 +47,7 @@ R – Read: Đọc, truy vấn dữ liệu (ví dụ: lấy danh sách sinh viê
 U – Update: Cập nhật, chỉnh sửa dữ liệu đã có (ví dụ: đổi tên sinh viên có id = 05 từ "Nam" thành "Minh").
 
 D – Delete: Xóa dữ liệu (ví dụ: xóa sinh viên có ID = 5).
-``
+```
 class CustomerController extends Controller
 {
     public function readCustomer()
@@ -56,4 +56,4 @@ class CustomerController extends Controller
         return view('Customer', compact('customer'));
     }
 }
-``
+```
