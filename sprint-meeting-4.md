@@ -57,3 +57,15 @@ class CustomerController extends Controller
     }
 }
 ```
+ # custom blade.php
+```@foreach($customer as $st)
+
+<div class ="row">
+<div class ="col"> {{$st -> customerName}}</div>
+<div class ="col"> {{$st -> customerAddress}}</div>
+
+</div>
+
+@endforeach
+</div>
+```
