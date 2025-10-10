@@ -25,7 +25,7 @@ Table: Student(id, studentID, studentName, studentAddress, CreatedAt)
 
 # User story 9: ORM
 ORM là kĩ thuật làm việc với cơ sở dữ liệu bằng đối tượng
-## code 
+### code 
 ```
 php artisan key:generate
 php artisan migrate
@@ -57,7 +57,7 @@ class CustomerController extends Controller
     }
 }
 ```
-## custom blade.php
+### custom blade.php
 ```@foreach($customer as $st)
 
 <div class ="row">
