@@ -11,9 +11,7 @@ public function bookStore(Request $request)
         return response()->json($data);
     } 
 ```  
-- demo ( ảnh )  
 
 # user story 15: Resful API(post)
-1. miêu tả  
-2. code 
-3. demo
+### 1. miêu tả  
+-API RESTful là một điểm cuối API tuân theo các nguyên tắc REST và sử dụng phương thức HTTP POST để gửi dữ liệu đến máy chủ . Nó chủ yếu được sử dụng để tạo tài nguyên mới trên máy chủ, chẳng hạn như thêm bản ghi mới vào cơ sở dữ liệu. Dữ liệu được gửi trong phần thân yêu cầu , thường ở định dạng JSON , và máy chủ sẽ phản hồi bằng mã trạng thái để xác nhận thao tác.
