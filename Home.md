@@ -7,8 +7,23 @@
 
 - PHP code must end with ?> tag (nếu cần, với file PHP thuần có thể bỏ ?>).
 
-- Code runs without syntax error in PHP interpreter.
+- Code runs without syntax error in PHP interpreter.  
+code :
+```$quoc = "quoc";
+        echo $quoc . "<br>";
 
+        $age = ;
+        if ($age > 18) {    
+            echo "Du tuoi bau cu<br>";
+        } else {
+            echo "Khong du tuoi<br>";
+        }
+
+        $a = 4;
+        $b = 9;
+        $sum = $a + $b;
+        echo "sum = $sum<br>";
+```
 # story 2 
 Conditional statements in PHP, such as if, else, and elseif, are used to make decisions based on whether a condition is true or false.
 
