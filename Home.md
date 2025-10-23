@@ -1,27 +1,13 @@
-# story 1 
-PHP starts with an opening tag and ends with a closing tag to separate PHP code from HTML.
+# User story 1 
+- As a beginner PHP learner I want to know that a PHP script always starts with So that I can write valid PHP code that runs correctly.
 
-Variables in PHP are declared using a dollar sign and do not require explicit data types.
+- Acceptance Criteria:
 
-Constants are declared to store fixed values that do not change during program execution.
+- PHP code must begin with <?php tag.
 
-PHP supports various basic data types such as strings, integers, floats, booleans, arrays, objects, and null values.
+- PHP code must end with ?> tag (nếu cần, với file PHP thuần có thể bỏ ?>).
 
-To display output in the browser, PHP uses simple commands to print text or variables.
-
-PHP provides operators to perform arithmetic operations, value assignment, comparisons, and logical expressions.
-
-Conditional statements in PHP are used to evaluate conditions and execute different logic based on the result.
-
-Loops are used to repeatedly execute a block of code as long as a condition is true.
-
-Functions in PHP allow grouping of reusable code that performs a specific task.
-
-Arrays are used to store multiple values in a single variable and can be indexed or associative.
-
-PHP supports object-oriented programming with concepts like classes, objects, properties, and methods.
-
-External files can be included in a PHP page to reuse code and structure the program more efficiently.
+- Code runs without syntax error in PHP interpreter.
 
 # story 2 
 Conditional statements in PHP, such as if, else, and elseif, are used to make decisions based on whether a condition is true or false.
