@@ -24,28 +24,35 @@ code :
         $sum = $a + $b;
         echo "sum = $sum<br>";
 ```
-# story 2 
-Conditional statements in PHP, such as if, else, and elseif, are used to make decisions based on whether a condition is true or false.
+# User story 2: php programming Control
+- Cấu trúc điều kiện: if, else, elseif, switch — dùng để rẽ nhánh chương trình theo điều kiện.
 
-Switch statements are used when there are multiple possible values for a variable, allowing for cleaner multi-condition checks.
+- Vòng lặp: for, while, do...while, foreach — lặp lại một khối mã nhiều lần.
 
-Loops help repeat blocks of code multiple times. Common loops in PHP include for, while, do-while, and foreach.
+- Câu lệnh điều khiển luồng: break, continue, return, exit — dùng để dừng, bỏ qua hoặc thoát khỏi hàm/chương trình.  
+code:
+```<?php
+$age = 20;
+if ($age >= 18) {
+    echo "Bạn đã đủ tuổi trưởng thành.";
+} else {
+    echo "Bạn chưa đủ tuổi.";
+}
+echo "<br>Số từ 1 đến 5: ";
+for ($i = 1; $i <= 5; $i++) {
+    echo $i . " ";
+}
+$colors = ["Đỏ", "Xanh", "Vàng"];
+echo "<br>Màu sắc: ";
+foreach ($colors as $color) {
+    echo $color . " ";
+}
+?> 
+```
 
-The for loop is used when the number of iterations is known or controlled with a counter.
 
-The while loop continues to execute a block of code as long as a specified condition remains true.
 
-The do-while loop runs the block at least once before checking the condition, making it slightly different from a regular while loop.
-
-The foreach loop is specifically used to iterate through each element in an array, especially associative arrays.
-
-Break statements are used to exit a loop or switch statement early when a condition is met.
-
-Continue statements skip the current iteration of a loop and move to the next one.
-
-Control structures help organize program logic, reduce code repetition, and increase readability and efficiency.
-
-# story 3
+# User story 3:
 Methods in PHP are functions defined inside a class and are used to define behaviors or actions for objects created from that class.
 
 A method is called using the object name followed by the arrow operator and the method name.
